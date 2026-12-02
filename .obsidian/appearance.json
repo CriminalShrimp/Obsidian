@@ -8,5 +8,6 @@
   "monospaceFontFamily": "JetBrains Mono",
   "interfaceFontFamily": "JetBrains Mono",
   "cssTheme": "Dark Moss",
-  "accentColor": ""
+  "accentColor": "",
+  "showRibbon": true
 }

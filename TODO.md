@@ -57,9 +57,9 @@
 - [x] Fazer a criação de Sumario nos arquivos.
 - [x] Usar as marcações em hmtl para centralizar e dar descrição as imagens
 ## Obisidan 2026 Segundo Semestre
-- [x] [[Windows Subsystem for Linux (WSL)]]
+- [x] Windows Subsystem for Linux (WSL)
 - [x] Fazer as instruções todas bonitinhas no Docker
-- [ ] BurpSuit
+- [/] BurpSuite
 - [ ] Fazer Equipamentos e conceitos de redes
 	- [ ] [[Switch]]
 	- [ ] [[Gateway]]
@@ -81,7 +81,8 @@
 		- [ ] HTTP
 	- [ ] [[Modelo OSI e Modelo TCP IP]]
 - [x] Terminar o curso do Linux 🔺
-- [ ] Nano/Vim no Linux
+- [x] Nano/Vim no Linux
 - [ ] Programação (Java,Python,etc)
 ## Obisidian 2027 Primeiro Semestre
-- [ ] IA e Agentes
+- [ ] LLMs, IA e Agentes
+- [ ] LDPD, Marco Civil da Internet

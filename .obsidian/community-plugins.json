@@ -1,14 +1,13 @@
 [
-  "obsidian-wordnet-plugin",
   "colored-text",
+  "convert-url-to-iframe",
+  "obsidian-excalidraw-plugin",
+  "obsidian-git",
+  "obsidian-icon-folder",
+  "image-converter",
+  "obsidian-image-toolkit",
   "obsidian-reading-time",
   "tag-wrangler",
-  "obsidian-image-toolkit",
-  "image-converter",
-  "obsidian-excalidraw-plugin",
-  "github-sync",
-  "obsidian-icon-folder",
   "obsidian-task-progress-bar",
-  "obsidian-git",
-  "convert-url-to-iframe"
+  "obsidian-wordnet-plugin"
 ]
