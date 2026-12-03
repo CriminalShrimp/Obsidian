@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "proxy",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -115,7 +115,8 @@
               "title": "tg-left-sidebar"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -222,11 +223,14 @@
       "obsidian-task-progress-bar:Abrir visualização Task Genius": false
     }
   },
-  "active": "420dc43a5ed7a7c6",
+  "active": "f682904b3dcc6f8d",
   "lastOpenFiles": [
+    "Redes/Proxy.md",
+    "RedTeam/Command N Control (CNC-C2).md",
     "Ferramentas/Burp Suite.md",
-    "Trash/Imagens/Img Ferramentas/Burp Suite interface.png",
     "TODO.md",
+    "Ferramentas/Docker.md",
+    "Trash/Imagens/Img Ferramentas/Burp Suite interface.png",
     "Abreviações.md",
     "Linux/Linux Courses.md",
     "Windows/Windows Subsystem for Linux (WSL).md",
@@ -235,14 +239,12 @@
     "Redes/Protocolos.md",
     "Linux/Sistema de Arquivos.md",
     "Trash/Imagens/Img Linux/ComandosEmacs.pdf",
-    "Ferramentas/Docker.md",
     "BlueTeam/Suricata.md",
     "Cisco/Packet Tracer/Packet Tracer/Cisco Exercicios.md",
     "RedTeam/Ataques de Engenharia Social.md",
     "RedTeam/Denial of Service (DDoS).md",
     "Trash/Imagens/Img Conceitos/ECDH.md",
     "Cisco/Defesa de Rede - Cisco.md",
-    "RedTeam/Command N Control (CNC-C2).md",
     "Trash/Imagens/Img Linux/Commands for vi.pdf",
     "Trash/Imagens/Img Linux/VIM Key Commands.png",
     "Trash/Imagens/Img Linux/Nano.png",
