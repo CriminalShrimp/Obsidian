@@ -7,7 +7,7 @@
 		
 ----
 
-Ambas as ferramentas servem para a realização de teste em aplicações web, sendo **Burp Suite** a ferramenta consolidada no mercado, existe também o **Caido**, uma versão alternativa que vem crescendo como um solução mais moderna.
+**Burp Suite** é a ferramenta mais famosa e consolidada no mercado para a realização de teste em aplicações web, que é quando são realizados diversos procedimentos na tentativa de encontra alguma falha em um site. Existe também o **Caido**, uma outra ferramenta que vem crescendo como um solução mais moderna para realização desses testes.
 
 ## Burp Suite
 
@@ -18,14 +18,15 @@ Existem diversos laboratórios e treinamentos para usar a ferramenta. Depois de 
   <figcaption>Interface do Burp Suite</figcaption>
 </figure>
 
-As diversas ferramentas dentro do Burp Suite se completam e também conversam entre elas mesma, algumas são simples de serem usadas, como o **Decoder**, que como o próprio nome já diz serve para decodificar textos, em **Proxy** já temos algo mais difícil de usar e entender, e também como o nome também já diz seu uso ele criar um [[Proxy]] para realização de testes. 
+As diversas funções dentro do Burp Suite se completam e conversam entre elas mesma, algumas são simples de serem usadas, como o **Decoder**, que como o próprio nome já diz serve para decodificar textos, em **Proxy** já temos algo mais difícil de usar e entender, e também como o nome também já diz seu uso ele criar um [[Proxy]] para realização de testes. 
 
 ### Target
 
 
 
-### Proxy 
+### Proxy
 
+Para usar essa função é necessário configurar o proxy em um navegador, ou utiliza o que esta presente na própria ferramenta.
 
 ### Intruder
 
