@@ -18,7 +18,9 @@ Existem diversos laboratórios e treinamentos para usar a ferramenta. Depois de 
   <figcaption>Interface do Burp Suite</figcaption>
 </figure>
 
-As diversas funções dentro do Burp Suite se completam e conversam entre elas mesma, algumas são simples de serem usadas, como o **Decoder**, que como o próprio nome já diz serve para decodificar textos, em **Proxy** já temos algo mais difícil de usar e entender, e também como o nome também já diz seu uso ele criar um [[Proxy]] para realização de testes. 
+As diversas funções dentro do Burp Suite se completam e conversam entre elas mesma, algumas são simples de serem usadas, como o **Decoder**, que como o próprio nome já diz serve para decodificar textos, em **Proxy** já temos algo mais difícil de usar e entender, e também como o nome também já diz seu uso ele criar um [[Proxy]] para realização de testes.
+
+Um comunicação funciona com uma pagina web funciona com **HTTP Request** e **HTTP Response**, cada um deles tem campos com dados específicos. 
 
 ### Target
 
@@ -29,6 +31,7 @@ As diversas funções dentro do Burp Suite se completam e conversam entre elas m
 Para usar essa função é necessário configurar o proxy em um navegador, ou utiliza o que esta presente na própria ferramenta.
 
 ### Intruder
+
 
 
 ### Repeater

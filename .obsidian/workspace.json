@@ -119,7 +119,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 283.5
+    "width": 244.5
   },
   "right": {
     "id": "50f367cb32660b6d",
@@ -222,7 +222,7 @@
       "obsidian-task-progress-bar:Abrir visualização Task Genius": false
     }
   },
-  "active": "1e80c182f859c816",
+  "active": "f682904b3dcc6f8d",
   "lastOpenFiles": [
     "Cisco/Defesa de Rede - Cisco.md",
     "Ferramentas/Burp Suite.md",
