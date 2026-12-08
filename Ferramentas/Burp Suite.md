@@ -28,7 +28,7 @@ Um comunicação funciona com uma pagina web funciona com **HTTP Request** e **H
 
 ### Proxy
 
-Para usar essa função é necessário configurar o proxy em um navegador, ou utiliza o que esta presente na própria ferramenta.
+Para usar essa função é necessário configurar o proxy em um navegador, ou utiliza o que esta presente na própria ferramenta. Aqui podemos interceptar a cominação que esta acontecendo entre a nossa maquina e o servidor, respectivamente o HTTP Request e o HTTP Response, e também é podemos encaminhar o Request para o **Repeater**.
 
 ### Intruder
 
@@ -36,7 +36,4 @@ Para usar essa função é necessário configurar o proxy em um navegador, ou ut
 
 ### Repeater
 
-
-
-
-
+Aqui é possível alterar campos e então envia-los para o servidor, nessa pagina é onde normalmente acontece os ataques.
