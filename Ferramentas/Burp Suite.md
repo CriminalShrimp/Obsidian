@@ -32,7 +32,12 @@ Para usar essa função é necessário configurar o proxy em um navegador, ou ut
 
 ### Intruder
 
+Aqui enviamos valores no **payload** (em poucas palavras é um "campo com o dado") do protocolo para realizar um ataque, existem 4 tipos, cada um com um proposito especifico, sendo eles:
 
+- **Sniper**: Comumente o mais usado, ele passa por todos os payloads e os e os insere um por vez na requisição com os dados desejados em cada campo.
+- **Battering Ram**: Diferente do Sniper esse ataque manda todos os payloads ao mesmo tempo em seus respectivos campos.
+- **Pitchfork**: Aqui é possível testar diversos payloads em diferentes posições, ou em posições especificas.
+- **Cluster Bomb**: Uma mistura entre o Sniper e o Pitchfork, realiza um ataque igual o do Sniper porém pode testa simultaneamente todos os payloads. 
 
 ### Repeater
 
