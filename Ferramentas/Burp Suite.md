@@ -9,8 +9,6 @@
 
 **Burp Suite** é a ferramenta mais famosa e consolidada no mercado para a realização de teste em aplicações web, que é quando são realizados diversos procedimentos na tentativa de encontra alguma falha em um site. Existe também o **Caido**, uma outra ferramenta que vem crescendo como um solução mais moderna para realização desses testes.
 
-## Burp Suite
-
 Existem diversos laboratórios e treinamentos para usar a ferramenta. Depois de iniciar um projeto temos a tela inicial, nela estão presentes os menus com as principais funções da ferramenta como **Target**, **Proxy**, **Intruder**, e **Repeater**.
 
 <figure style="text-align: center;">
@@ -24,7 +22,7 @@ Um comunicação funciona com uma pagina web funciona com **HTTP Request** e **H
 
 ### Target
 
-
+Usado para analisar e mapear o site, ajudando a visualizar paramentos, domínios, arquivos, etc. A partir daqui que normalmente encaminhamos os HTTP Request/Response para as outras ferramentas do Brup Suit.
 
 ### Proxy
 

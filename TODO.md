@@ -59,7 +59,7 @@
 ## Obisidan 2026 Segundo Semestre
 - [x] Windows Subsystem for Linux (WSL)
 - [x] Fazer as instruções todas bonitinhas no Docker
-- [/] BurpSuite
+- [x] BurpSuite
 - [ ] Fazer Equipamentos e conceitos de redes
 	- [ ] [[Switch]]
 	- [ ] [[Gateway]]
@@ -86,3 +86,4 @@
 ## Obisidian 2027 Primeiro Semestre
 - [ ] LLMs, IA e Agentes
 - [ ] LDPD, Marco Civil da Internet
+- [ ] Burp Suit Aprofundado
